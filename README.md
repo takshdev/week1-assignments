@@ -97,8 +97,8 @@ A responsive, multi-page personal portfolio website showcasing my profile, educa
 ### Project Links
 
 - **Live Portfolio:** https://taksh-developer-portfolio.netlify.app/
-- **GitHub Repository:** https://github.com/Taksh1213/week1-assignments
-- **GitHub Profile:** https://github.com/Taksh1213
+- **GitHub Repository:** https://github.com/takshdev/week1-assignments
+- **GitHub Profile:** https://github.com/takshdev
 - **MERN Stack Portfolio:** https://taksh-dev.vercel.app
 
 ---
@@ -262,7 +262,7 @@ Screenshots of all three assignments are stored in the `screenshots/` folder.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Taksh1213/week1-assignments.git
+git clone https://github.com/takshdev/week1-assignments.git
 ```
 
 2. Open the `week1-assignments` folder in Visual Studio Code.
@@ -291,7 +291,7 @@ git clone https://github.com/Taksh1213/week1-assignments.git
 
 ### GitHub Repository
 
-https://github.com/Taksh1213/week1-assignments
+https://github.com/takshdev/week1-assignments
 
 ---
 
@@ -299,7 +299,7 @@ https://github.com/Taksh1213/week1-assignments
 
 **Taksh Renuka**
 
-- GitHub: https://github.com/Taksh1213
+- GitHub: https://github.com/takshdev
 - MERN Stack Portfolio: https://taksh-dev.vercel.app
 
 ---
